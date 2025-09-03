@@ -1,0 +1,12 @@
+./full_dhd2 1AHO 77 2 L1T11 0.5 2000 10 0.00001 0.0 refine_parms crystal_data_1AHO 0.1 L1T1.init 0 0.4 
+
+Protein Size: 64
+
+Residue Types:
+18 7 3 10 15 16 18 3 3 18 2 8 13 15 19 8 10 1 2 20 15 8 2 5 5 8 13 7 17 7 10 5 12 10 15 8 4 14 20 12 11 15 10 2 20 8 15 8 15 7 17 11 3 6 18 1 13 7 10 11 10 1 8 6 
+
+
+Initial R-Factor: 0.028369
+
+Initial RMS error in the Scattering Factors: 7.299434
+
