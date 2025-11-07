@@ -1,4 +1,4 @@
-PROGRAM = full_dhd4
+PROGRAM = refine
 MAINFILE= refine_full
 FILES.c = ${MAINFILE}.c motifproj.c mincost.c mapping_density.c
 FILES.o = ${FILES.c:.c=.o}
@@ -26,16 +26,16 @@ mincost.o: mincost.c ${FILES.h}
 ProID           = 1AHO
 NumSol          = 77
 NumConform      = 2
-id              = n2
+id              = L1T1
 beta            = 0.5
-maxiter         = 5000
-iterstride      = 10
+maxiter         = 1000
+iterstride      = 20
 stoperr         = 0.0000001
 epsilon         = 0.0
 bfactor_file    = refine_parms
 crystal_file    = crystal_data_1AHO
 metric_k	= 0.1
-init_file       = n1.init
+init_file       = L1.init
 seed            = 0
 filter_strength = 0.4
 

@@ -1039,9 +1039,6 @@ void projA(double (***VXo)[16][3], double (****SCo)[3], double (***CTo)[3], doub
 
 		motifproj(4,OXTMotif,SCo[c][ProLen-1][NumSegs[RT[ProLen-1]]],SCA[c][ProLen-1][NumSegs[RT[ProLen-1]]]);
 		ShortProj(4,SCA[c][ProLen-1][NumSegs[RT[ProLen-1]]],SCo[c][ProLen-1][NumSegs[RT[ProLen-1]]],SCA[c][ProLen-1][NumSegs[RT[ProLen-1]]],srad);
-
-		//printf("%lf\n",RMSD(5,SCo[c][0][NumSegs[RT[0]]],SCA[c][0][NumSegs[RT[0]]]));
-		//printf("%lf\n",RMSD(4,SCo[c][ProLen-1][NumSegs[RT[ProLen-1]]],SCA[c][ProLen-1][NumSegs[RT[ProLen-1]]]));
 		}
 
 	// Density Constraint
